@@ -11,17 +11,17 @@ jobs:
     steps:
       - name: Pull Latest Code
         run: |
-          cd /home/ubuntu/github-action-ci-cd
+          cd /home/ubuntu/devopscourse/github-action-ci-cd
           git pull origin master
 
       - name: Install Dependencies
         run: |
-          cd /home/ubuntu/github-action-ci-cd
+          cd /home/ubuntu/devopscourse/github-action-ci-cd
           npm i
 
       - name: Run Tests
         run: |
-          cd /home/ubuntu/github-action-ci-cd
+          cd /home/ubuntu/devopscourse/github-action-ci-cd
           npm run test
 
   cd:
