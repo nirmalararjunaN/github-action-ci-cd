@@ -60,11 +60,10 @@ docker run -p 3000:3000 github-action-ci-cd
 
 On every push to `master`, the workflow in `.github/workflows/main.yml`:
 
-1. Checks out the repository on a self-hosted runner
-2. Syncs the app to `/home/ubuntu/github-action-ci-cd/`
-3. Installs dependencies (`npm i`)
-4. Runs tests (`npm run test`)
-5. Restarts the app with PM2 (`pm2 restart backend-prod`)
+1. Pulls the latest code in `/home/ubuntu/devopscourse/github-action-ci-cd/` on a self-hosted runner
+2. Installs dependencies (`npm i`)
+3. Runs tests (`npm run test`)
+4. Starts the `index` PM2 process if missing, or restarts it if already running
 
 ## Project Structure
 
